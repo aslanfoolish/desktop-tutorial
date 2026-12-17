@@ -34,6 +34,7 @@ One loop. One baseline. One stop condition.
 | Path | What it is |
 |---|---|
 | [`docs/ai-transformation-loop.md`](docs/ai-transformation-loop.md) | The five-step delivery logic, with acceptance criteria per step |
+| [`docs/why-loop-before-tools.md`](docs/why-loop-before-tools.md) | How AI islands form, and the one-minute test for any AI tool |
 | [`docs/active-learning-for-agents.md`](docs/active-learning-for-agents.md) | A triage-first workflow so AI agents learn instead of declaring "can't do it" |
 | [`docs/framework-distillation.md`](docs/framework-distillation.md) | Turning articles, talks, and cases into reusable, testable frameworks |
 | [`templates/`](templates/) | Fill-in worksheets: loop selection, baseline & acceptance, weekly review |
